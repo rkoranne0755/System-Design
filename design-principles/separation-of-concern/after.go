@@ -1,4 +1,4 @@
-// File: design-patterns/principles/soc/after.go
+c// File: design-patterns/principles/soc/after.go
 // Topic: Separation of Concerns (AFTER) — layered, swappable parts
 // Run via main.go
 //
